@@ -1,0 +1,23 @@
+{
+  "name": "curso3_m1",
+  "version": "1.0.0",
+  "description": "Primer proyecto del curso: Desarrollo del lado servidor con NodeJS, Express y MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "devstart": "nodemon server.js",
+    "test": "echo \"Sin pruebas automatizadas\""
+  },
+  "keywords": [],
+  "author": "Albeiro B.",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.4.1",
+    "morgan": "^1.10.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
